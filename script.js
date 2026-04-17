@@ -26,7 +26,7 @@ function sayYes() {
       flex-direction: column;
     ">
       <img src="https://media.tenor.com/3h8J8kW8lTkAAAAC/cute-bear.gif" style="max-width:250px; border-radius:12px;" />
-      <h1 style="font-size: 3rem;">Я так и знал(а)! 😍</h1>
+      <h1 style="font-size: 3rem;">Еще бы не навсегда с таким красавчиком!)</h1>
     </div>
   `;
 }
